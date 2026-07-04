@@ -11,8 +11,8 @@ interface LogoProps {
 }
 
 const imageSizes = {
-  sm: "max-h-6 w-auto max-w-[4.5rem] object-contain object-left",
-  md: "max-h-9 w-auto max-w-[6.5rem] object-contain object-left",
+  sm: "max-h-[44px] w-auto max-w-[5.75rem] object-contain object-left",
+  md: "max-h-[56px] w-auto max-w-[7.25rem] object-contain object-left",
 };
 
 /**

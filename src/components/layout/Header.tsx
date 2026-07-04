@@ -35,7 +35,7 @@ export function Header() {
       )}
     >
       <Container>
-        <div className="flex h-14 items-center justify-between py-2">
+        <div className="flex h-16 items-center justify-between py-2">
           <Logo size="sm" onClick={() => setMenuOpen(false)} />
 
           {/* Navegação desktop */}
