@@ -6,13 +6,20 @@ import { BRAND } from "@/data/content";
 interface LogoProps {
   className?: string;
   onClick?: () => void;
+  /** `sm` = header compacto; `md` = footer e demais usos */
+  size?: "sm" | "md";
 }
 
+const imageSizes = {
+  sm: "max-h-6 w-auto max-w-[4.5rem] object-contain object-left",
+  md: "max-h-9 w-auto max-w-[6.5rem] object-contain object-left",
+};
+
 /**
- * Marca do topo. Tenta usar /images/logo.png (solte a sua logo lá) e, se não
- * existir, exibe a versão em texto com fonte script + ícone.
+ * Marca do site. Usa `/images/logo.png` quando disponível; caso contrário,
+ * exibe um fallback minimalista (ícone + texto pequeno).
  */
-export function Logo({ className, onClick }: LogoProps) {
+export function Logo({ className, onClick, size = "md" }: LogoProps) {
   const [useImage, setUseImage] = useState(true);
 
   return (
@@ -20,24 +27,24 @@ export function Logo({ className, onClick }: LogoProps) {
       href="#top"
       onClick={onClick}
       aria-label={`${BRAND.name} — início`}
-      className={cn("group inline-flex items-center gap-2.5", className)}
+      className={cn("group inline-flex shrink-0 items-center", className)}
     >
       {useImage ? (
         <img
           src="/images/logo.png"
           alt={BRAND.name}
-          className="h-7 w-auto"
+          className={imageSizes[size]}
           onError={() => setUseImage(false)}
         />
       ) : (
-        <>
-          <span className="grid h-8 w-8 place-items-center rounded-full bg-gold-500/15 text-gold-400 ring-1 ring-gold-500/30 transition-colors group-hover:bg-gold-500/25">
-            <Scissors className="h-4 w-4 -rotate-45" />
+        <span className="inline-flex items-center gap-2">
+          <span className="grid h-7 w-7 place-items-center rounded-full bg-gold-500/15 text-gold-400 ring-1 ring-gold-500/30">
+            <Scissors className="h-3.5 w-3.5 -rotate-45" />
           </span>
-          <span className="font-condensed text-lg leading-none tracking-[0.1em] text-white uppercase">
+          <span className="font-condensed text-sm leading-none tracking-[0.08em] text-white uppercase">
             {BRAND.name}
           </span>
-        </>
+        </span>
       )}
     </a>
   );

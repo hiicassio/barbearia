@@ -35,8 +35,8 @@ export function Header() {
       )}
     >
       <Container>
-        <div className="flex h-18 items-center justify-between py-3">
-          <Logo onClick={() => setMenuOpen(false)} />
+        <div className="flex h-14 items-center justify-between py-2">
+          <Logo size="sm" onClick={() => setMenuOpen(false)} />
 
           {/* Navegação desktop */}
           <nav className="hidden items-center gap-1 lg:flex">
@@ -45,7 +45,7 @@ export function Header() {
                 key={link.id}
                 onClick={() => handleNav(link.id)}
                 className={cn(
-                  "relative rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                  "relative rounded-full px-3 py-1.5 text-[0.8125rem] font-medium transition-colors",
                   active === link.id
                     ? "text-gold-300"
                     : "text-slate-300 hover:text-white"
@@ -66,11 +66,11 @@ export function Header() {
           <div className="flex items-center gap-2">
             <Button
               size="sm"
-              className="hidden sm:inline-flex"
+              className="hidden px-4 py-2 text-xs sm:inline-flex"
               onClick={() => startBooking()}
             >
-              <CalendarCheck className="h-4 w-4" />
-              Agendar Horário
+              <CalendarCheck className="h-3.5 w-3.5" />
+              Agendar
             </Button>
 
             <button

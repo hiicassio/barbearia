@@ -45,7 +45,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5.5rem; /* offset for fixed header */
+    scroll-padding-top: 4rem; /* offset for fixed header */
   }
 
   body {
