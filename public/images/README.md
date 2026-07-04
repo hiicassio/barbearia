@@ -12,7 +12,7 @@ automaticamente (é só recarregar a página).
 | Arquivo             | Onde aparece                          | Proporção sugerida |
 | ------------------- | ------------------------------------- | ------------------ |
 | `logo.png`          | Logo no topo e no rodapé              | ~ 200×80 (PNG)     |
-| `hero.jpg`          | Fundo da primeira dobra (Hero)        | 16:9 (paisagem)    |
+| `hero.png`          | Fundo da primeira dobra (Hero)        | 16:9 (paisagem)    |
 | `about-1.jpg`       | "Sobre" — foto principal              | 4:5 (retrato)      |
 | `about-2.jpg`       | "Sobre" — foto secundária             | 1:1                |
 | `about-3.jpg`       | "Sobre" — foto inferior               | 4:3                |

@@ -25,9 +25,9 @@ const REMOTE = {
 
 export const IMAGES = {
   hero: {
-    local: "/images/hero.jpg",
+    local: "/images/hero.png",
     remote: REMOTE.modernSalon,
-    alt: "Barbeiro finalizando o corte de um cliente em ambiente moderno",
+    alt: "Barbeiro aplicando creme de barbear com pincel em ambiente clássico",
   },
   aboutMain: {
     local: "/images/about-1.png",
